@@ -633,6 +633,12 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Size",
+          "name": "Size",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -691,7 +697,7 @@
         "uuid": "8df2f29a-df03-4271-980f-9b5acafffeb5"
       }
     ],
-    "used_designators": "RST1,C1-12,D1-74,#PWR1-20,R1-10,J1,SW1-74,U1-2",
+    "used_designators": "#PWR1-20,D1-74,RST1,C1-8,R1-10,J1,SW1-74,U1-2",
     "variants": []
   },
   "sheets": [
