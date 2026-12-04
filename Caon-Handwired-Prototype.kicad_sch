@@ -4043,6 +4043,12 @@
 		(uuid "4c373ab9-c19e-4afa-9216-85c3baf33943")
 	)
 	(junction
+		(at 215.9 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50a802db-518a-4cb7-a073-a7f2609415f3")
+	)
+	(junction
 		(at 285.75 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4143,12 +4149,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "694f4558-ba26-47d8-a8db-f2373c341a53")
-	)
-	(junction
-		(at 215.9 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6a0169c9-e711-4bdb-98cc-f5037cd9328f")
 	)
 	(junction
 		(at 222.25 120.65)
@@ -6244,16 +6244,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 104.14) (xy 228.6 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6641dc7c-7b39-4e91-ab7f-4662e2ece203")
-	)
-	(wire
-		(pts
 			(xy 182.88 90.17) (xy 182.88 120.65)
 		)
 		(stroke
@@ -7091,6 +7081,16 @@
 			(type default)
 		)
 		(uuid "a14c7613-bd07-4ec2-a67c-55f0c47a4100")
+	)
+	(wire
+		(pts
+			(xy 215.9 104.14) (xy 228.6 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1c06209-cb98-4458-b9b9-a9db359cacab")
 	)
 	(wire
 		(pts
@@ -8084,16 +8084,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 102.87) (xy 215.9 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc8bd193-30b6-4cdf-9f44-d35ac61605d8")
-	)
-	(wire
-		(pts
 			(xy 397.51 101.6) (xy 408.94 101.6)
 		)
 		(stroke
@@ -8481,6 +8471,16 @@
 			(type default)
 		)
 		(uuid "f14c99eb-1b20-4c5d-8469-817bc0088b6e")
+	)
+	(wire
+		(pts
+			(xy 215.9 102.87) (xy 215.9 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1c99f0a-f556-4c2e-a837-db481de95c50")
 	)
 	(wire
 		(pts
@@ -12361,7 +12361,7 @@
 	)
 	(symbol
 		(lib_id "Diodes:1N4148W")
-		(at 214.63 190.5 90)
+		(at 215.9 190.5 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12371,7 +12371,7 @@
 		(dnp no)
 		(uuid "18453228-bd41-46d8-bef0-edb432b8120d")
 		(property "Reference" "D53"
-			(at 215.138 186.436 90)
+			(at 216.408 186.436 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12382,7 +12382,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 215.138 188.214 90)
+			(at 216.408 188.214 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12393,7 +12393,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 219.075 190.5 0)
+			(at 220.345 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12404,7 +12404,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 214.63 190.5 0)
+			(at 215.9 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12415,7 +12415,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 214.63 190.5 0)
+			(at 215.9 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12426,7 +12426,7 @@
 			)
 		)
 		(property "Size" "SOD-123"
-			(at 214.884 192.786 90)
+			(at 216.154 192.786 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12437,7 +12437,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 214.63 190.5 0)
+			(at 215.9 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12448,7 +12448,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 214.63 190.5 0)
+			(at 215.9 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13383,7 +13383,7 @@
 	)
 	(symbol
 		(lib_id "Diodes:1N4148W")
-		(at 214.63 158.75 90)
+		(at 215.9 158.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13393,7 +13393,7 @@
 		(dnp no)
 		(uuid "28b75599-99e4-43d5-be7f-de0fdaf83789")
 		(property "Reference" "D38"
-			(at 215.138 154.686 90)
+			(at 216.408 154.686 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13404,7 +13404,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 215.138 156.464 90)
+			(at 216.408 156.464 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13415,7 +13415,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 219.075 158.75 0)
+			(at 220.345 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13426,7 +13426,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 214.63 158.75 0)
+			(at 215.9 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13437,7 +13437,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 214.63 158.75 0)
+			(at 215.9 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13448,7 +13448,7 @@
 			)
 		)
 		(property "Size" "SOD-123"
-			(at 214.884 161.036 90)
+			(at 216.154 161.036 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13459,7 +13459,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 214.63 158.75 0)
+			(at 215.9 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13470,7 +13470,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 214.63 158.75 0)
+			(at 215.9 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21616,7 +21616,7 @@
 	)
 	(symbol
 		(lib_id "Diodes:1N4148W")
-		(at 214.63 129.54 90)
+		(at 215.9 129.54 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21626,7 +21626,7 @@
 		(dnp no)
 		(uuid "97f4e485-c153-4cee-987f-978508f70c0e")
 		(property "Reference" "D23"
-			(at 215.138 125.476 90)
+			(at 216.408 125.476 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21637,7 +21637,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 215.138 127.254 90)
+			(at 216.408 127.254 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21648,7 +21648,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 219.075 129.54 0)
+			(at 220.345 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21659,7 +21659,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 214.63 129.54 0)
+			(at 215.9 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21670,7 +21670,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 214.63 129.54 0)
+			(at 215.9 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21681,7 +21681,7 @@
 			)
 		)
 		(property "Size" "SOD-123"
-			(at 214.884 131.826 90)
+			(at 216.154 131.826 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21692,7 +21692,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 214.63 129.54 0)
+			(at 215.9 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21703,7 +21703,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 214.63 129.54 0)
+			(at 215.9 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22203,7 +22203,7 @@
 	)
 	(symbol
 		(lib_id "Diodes:1N4148W")
-		(at 214.63 218.44 90)
+		(at 215.9 218.44 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22213,7 +22213,7 @@
 		(dnp no)
 		(uuid "a659c3f2-468d-4d12-9393-f5c377353e1a")
 		(property "Reference" "D67"
-			(at 215.138 214.376 90)
+			(at 216.408 214.376 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22224,7 +22224,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 215.138 216.154 90)
+			(at 216.408 216.154 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22235,7 +22235,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 219.075 218.44 0)
+			(at 220.345 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22246,7 +22246,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 214.63 218.44 0)
+			(at 215.9 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22257,7 +22257,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 214.63 218.44 0)
+			(at 215.9 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22268,7 +22268,7 @@
 			)
 		)
 		(property "Size" "SOD-123"
-			(at 214.884 220.726 90)
+			(at 216.154 220.726 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22279,7 +22279,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 214.63 218.44 0)
+			(at 215.9 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22290,7 +22290,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 214.63 218.44 0)
+			(at 215.9 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22756,7 +22756,7 @@
 	)
 	(symbol
 		(lib_id "Diodes:1N4148W")
-		(at 214.63 99.06 90)
+		(at 215.9 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22766,7 +22766,7 @@
 		(dnp no)
 		(uuid "b130d755-6469-456a-9ec0-6d98787028ab")
 		(property "Reference" "D8"
-			(at 215.138 94.996 90)
+			(at 216.408 94.996 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22777,7 +22777,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 215.138 96.774 90)
+			(at 216.408 96.774 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22788,7 +22788,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 219.075 99.06 0)
+			(at 220.345 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22799,7 +22799,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 214.63 99.06 0)
+			(at 215.9 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22810,7 +22810,7 @@
 			)
 		)
 		(property "Description" "75V 0.15A Fast Switching Diode, SOD-123"
-			(at 214.63 99.06 0)
+			(at 215.9 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22821,7 +22821,7 @@
 			)
 		)
 		(property "Size" "SOD-123"
-			(at 214.884 101.346 90)
+			(at 216.154 101.346 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22832,7 +22832,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 214.63 99.06 0)
+			(at 215.9 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22843,7 +22843,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 214.63 99.06 0)
+			(at 215.9 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
